@@ -57,3 +57,15 @@ public class Main {
         );
     }
 }
+
+import modelo.Casa;
+
+financiamentos.add(
+        new Casa(
+                350000,
+                20,
+                0.09,
+                150
+        )
+);
+
